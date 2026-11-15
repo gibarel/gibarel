@@ -11,7 +11,6 @@ Desarrollador enfocado en construir aplicaciones eficientes, escalables e intuit
 - Co-creador / Desarrollador en [perrovaca.com](https://perrovaca.com)
 - Especializado en desarrollo **Full-Stack**, diseño de APIs y soluciones a medida.
 - Interesado en la arquitectura de software, gestión de proyectos y documentación técnica.
--
 
 ---
 
