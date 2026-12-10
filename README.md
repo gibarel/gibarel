@@ -1,8 +1,12 @@
 # 👋 Hola, soy Gabriel Fiasche
 
-### 🪄 Prestidigitador de Algoritmos | Full-Stack Developer
+### 🪄 Líder técnico y Jefe de Sistemas | Backend PHP/Laravel · Infraestructura y bases de datos (SQL Server) · Seguridad informática y evidencia digital | +30 años en tecnología | Fundador de perrovaca.com
 
-Desarrollador enfocado en construir aplicaciones eficientes, escalables e intuitivas. Me apasiona resolver problemas complejos a través de software bien estructurado, la automatización y el desarrollo de arquitectura moderna.
+Más de 30 años en tecnología, más de 20 como oficial del Servicio de Computación y Datos del Ejército Argentino. 
+
+Mi trabajo combina tres planos: técnico (desarrollo backend, servidores, redes y bases de datos), operativo (incidentes, continuidad y seguridad) y de gestión (conducción de equipos, proyectos, especificaciones técnicas y evaluación de proveedores para adquisiciones). 
+
+Actualmente desarrollo perrovaca.com, un proyecto creativo y tecnológico independiente, desde donde trabajo con organizaciones y emprendimientos en el diseño de soluciones digitales a medida.
 
 ---
 
@@ -21,6 +25,7 @@ Desarrollador enfocado en construir aplicaciones eficientes, escalables e intuit
 - Node.js
 - React / Next.js
 - php / laravel / codeigniter / symfony
+- Visual Basic - ASP 
 
 **Bases de Datos e Infraestructura:**
 - PostgreSQL / MongoDB / MySql / MSSql
