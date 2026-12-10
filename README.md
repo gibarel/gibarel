@@ -1,6 +1,6 @@
-# 👋 Hola, soy Gabriel Fiasche
+# Hola, soy Gabriel Fiasche
 
-### 🪄 Líder técnico y Jefe de Sistemas | Backend PHP/Laravel · Infraestructura y bases de datos (SQL Server) · Seguridad informática y evidencia digital | +30 años en tecnología | Fundador de perrovaca.com
+### Líder técnico y Jefe de Sistemas | Backend PHP/Laravel · Infraestructura y bases de datos (SQL Server) · Seguridad informática y evidencia digital | +30 años en tecnología | Fundador de perrovaca.com
 
 Más de 30 años en tecnología, más de 20 como oficial del Servicio de Computación y Datos del Ejército Argentino. 
 
@@ -10,7 +10,7 @@ Actualmente desarrollo perrovaca.com, un proyecto creativo y tecnológico indepe
 
 ---
 
-## 📖 Sobre mí
+## Sobre mí
 
 - Co-creador / Desarrollador en [perrovaca.com](https://perrovaca.com)
 - Especializado en desarrollo **Full-Stack**, diseño de APIs y soluciones a medida.
